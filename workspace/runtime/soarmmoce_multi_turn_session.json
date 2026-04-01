@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "valid": true,
+  "robot_id": "soarmmoce",
+  "source": "init_home",
+  "initialized_at": 1775028647.462108,
+  "updated_at": 1775028686.2648928,
+  "joints": {
+    "shoulder_lift": {
+      "zero_raw_mod": 1213.0,
+      "last_raw_mod": 1213.0,
+      "continuous_raw": 0.0
+    },
+    "elbow_flex": {
+      "zero_raw_mod": 663.0,
+      "last_raw_mod": 366.0,
+      "continuous_raw": -297.0
+    }
+  }
+}

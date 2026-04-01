@@ -1,0 +1,118 @@
+{
+  "saved_at": "2026-04-01 15:31:19",
+  "pose_count": 2,
+  "poses": [
+    {
+      "index": 1,
+      "joint_targets_deg": {
+        "shoulder_pan": -5.978021978021978,
+        "shoulder_lift": -0.0,
+        "elbow_flex": -39.786202566964285,
+        "wrist_flex": 5.0989010989010985,
+        "wrist_roll": 1.3186813186813187
+      },
+      "tcp_pose": {
+        "xyz": [
+          -0.05304168476330391,
+          0.22311832904359286,
+          0.24676288682701425
+        ],
+        "rpy": [
+          -2.176327503252958,
+          -0.018918866802464445,
+          0.14614201267452137
+        ],
+        "quat_wxyz": [
+          -0.46346516442045654,
+          0.8830524566566346,
+          0.06904254318860041,
+          -0.025525034602366607
+        ]
+      },
+      "raw_present_position": {
+        "shoulder_pan": 2115,
+        "shoulder_lift": 1213,
+        "elbow_flex": 3198,
+        "wrist_flex": 2105,
+        "wrist_roll": 2062
+      },
+      "multi_turn_state": {
+        "shoulder_lift": {
+          "last_raw_mod": 1213.0,
+          "continuous_raw": 0.0,
+          "motor_deg": 0.0,
+          "joint_deg": -0.0
+        },
+        "elbow_flex": {
+          "last_raw_mod": 3198.0,
+          "continuous_raw": 2535.0,
+          "motor_deg": 222.802734375,
+          "joint_deg": -39.786202566964285
+        }
+      },
+      "replay_joint_targets_deg": {
+        "shoulder_pan": -5.978021978021978,
+        "shoulder_lift": -0.0,
+        "elbow_flex": -39.786202566964285,
+        "wrist_flex": 5.0989010989010985,
+        "wrist_roll": 1.3186813186813187
+      }
+    },
+    {
+      "index": 2,
+      "joint_targets_deg": {
+        "shoulder_pan": -54.76923076923077,
+        "shoulder_lift": -0.0,
+        "elbow_flex": 4.990931919642858,
+        "wrist_flex": 5.0989010989010985,
+        "wrist_roll": 1.4065934065934067
+      },
+      "tcp_pose": {
+        "xyz": [
+          -0.14098766267721718,
+          0.060516067534495024,
+          0.3287054630855189
+        ],
+        "rpy": [
+          -1.3946432152145385,
+          -0.02416724848748814,
+          0.9803085746970379
+        ],
+        "quat_wxyz": [
+          -0.6799132480455398,
+          0.5621563913395101,
+          0.31045775534129333,
+          -0.3539973855224774
+        ]
+      },
+      "raw_present_position": {
+        "shoulder_pan": 2670,
+        "shoulder_lift": 1213,
+        "elbow_flex": 345,
+        "wrist_flex": 2105,
+        "wrist_roll": 2063
+      },
+      "multi_turn_state": {
+        "shoulder_lift": {
+          "last_raw_mod": 1213.0,
+          "continuous_raw": 0.0,
+          "motor_deg": 0.0,
+          "joint_deg": -0.0
+        },
+        "elbow_flex": {
+          "last_raw_mod": 345.0,
+          "continuous_raw": -318.0,
+          "motor_deg": -27.94921875,
+          "joint_deg": 4.990931919642858
+        }
+      },
+      "replay_joint_targets_deg": {
+        "shoulder_pan": -54.76923076923077,
+        "shoulder_lift": -0.0,
+        "elbow_flex": 4.990931919642858,
+        "wrist_flex": 5.0989010989010985,
+        "wrist_roll": 1.4065934065934067
+      }
+    }
+  ]
+}
